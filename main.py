@@ -36,3 +36,4 @@ prompt = 'How far is Paris from Bangalore?'
 #print(model.generate_text(prompt))
 result=client.foundation_models.TextModels.show()
 print(result)
+
